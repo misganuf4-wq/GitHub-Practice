@@ -1,0 +1,3 @@
+Lesson 1: Git and GitHub
+I created my first local file.
+I am learning how to use Git commands.
